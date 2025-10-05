@@ -117,9 +117,9 @@
                     <td class="table-light text-nowrap">{{ achat.CodeFournisseur }}</td>
                     <td class="table-light text-nowrap">{{ achat.NomBateau }}</td>
                     {% set q_class = 'text-danger' if achat.EcartQt < 0 else 'text-success' %}
-                    <td class="table-light text-nowrap {{ q_class }} fw-bold">{{ "{:.2f}".format(achat.EcartQt) }}</td>
+                    <td class="table-light text-nowrap {{ q_class }} fw-bold">{{ "{:,.2f}".format(achat.EcartQt)|replace(",", " ") }}</td>
                     {% set m_class = 'text-danger' if achat.EcartMontant < 0 else 'text-success' %}
-                    <td class="table-light text-nowrap {{ m_class }} fw-bold">{{ "{:.2f}".format(achat.EcartMontant) }}</td>
+                    <td class="table-light text-nowrap {{ m_class }} fw-bold">{{ "{:,.2f}".format(achat.EcartMontant)|replace(",", " ") }}</td>
                 </tr>
             {% endfor %}
             </tbody>

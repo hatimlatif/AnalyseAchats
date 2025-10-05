@@ -40,7 +40,7 @@ def login():
             flash("Bienvenue!", "success")  # Message de succès
             return redirect(url_for("dashboard"))
         except Exception as e:
-            flash("Invalid credentials", "danger")  # Message d’erreur
+            flash("Email ou Mot de Passe invalide!", "danger")  # Message d’erreur
     return render_template("login.html")  # Affichage de la page login
 
 
